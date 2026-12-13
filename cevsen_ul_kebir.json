@@ -1,4 +1,3 @@
-// GitHub: azan-kitablar/cevsen_ul_kebir.json
 {
   "id": "cevsen_ul_kebir",
   "title": "Cövşən-ül Kəbir",
@@ -27,8 +26,8 @@
       "transliterationAz": "Ya Xəyrəl-ğafirin, ya Xəyrəl-fatihin, ya Xəyrən-nasirin, ya Xəyrəl-hakimin, ya Xəyrər-raziqin, ya Xəyrəl-varisin, ya Xəyrəl-hamidin, ya Xəyrəz-zakirin, ya Xəyrəl-munzilin, ya Xəyrəl-muhsinin.\nSubhanəkə ya la ilahə illa ənt, əl-ğəvs, əl-ğəvs, xəllisna minən-nari ya Rəbb.",
       "translationAz": "Ey bağışlayanların ən xeyirlisi, ey xeyir qapılarını açanların ən xeyirlisi, ey yardım edənlərin ən xeyirlisi, ey hökm verənlərin ən xeyirlisi, ey ruzi verənlərin ən xeyirlisi, ey varislərin ən xeyirlisi, ey həmd edənlərin ən xeyirlisi, ey zikr edənlərin ən xeyirlisi, ey nemət nazil edənlərin ən xeyirlisi, ey yaxşılıq edənlərin ən xeyirlisi.\nSən bütün nöqsanlardan uzaqsan, Səndən başqa ilah yoxdur! İmdad, imdad! Bizi Cəhənnəm odundan xilas et, ey Rəbbimiz!",
       "noteAz": ""
-},
-{
+    },
+    {
       "number": 4,
       "titleAz": "4-cü Bab",
       "arabic": "يَا مَنْ لَهُ الْعِزَّةُ وَالْجَمَالُ، يَا مَنْ لَهُ الْقُدْرَةُ وَالْكَمَالُ، يَا مَنْ لَهُ الْمُلْكُ وَالْجَلَالُ، يَا مَنْ هُوَ الْكَبِيرُ الْمُتَعَالِ، يَا مُنْشِئَ السَّحَابِ الثِّقَالِ، يَا مَنْ هُوَ شَدِيدُ الْمِحَالِ، يَا مَنْ هُوَ سَرِيعُ الْحِسَابِ، يَا مَنْ هُوَ شَدِيدُ الْعِقَابِ، يَا مَنْ عِنْدَهُ حُسْنُ الثَّوَابِ، يَا مَنْ عِنْدَهُ أُمُّ الْكِتَابِ.\nسُبْحَانَكَ يَا لَا إِلٰهَ إِلَّا أَنْتَ، الْغَوْثَ الْغَوْثَ، خَلِّصْنَا مِنَ النَّارِ يَا رَبِّ.",
@@ -84,3 +83,5 @@
       "translationAz": "Ey hər yaradılanın yaradıcısı, ey hər məxluqun xaliqi, ey hər ruzilənənin ruzi verəni, ey hər mülkün sahibi, ey hər sıxıntıya düşənin kədərini açan, ey hər qəmlini fərəhləndirən, ey hər rəhm olunanın rəhm edəni, ey hər tənha qoyulanın yardımçısı, ey hər eyibli olanın eybini örtən, ey hər qovulanın sığınacağı.\nSən bütün nöqsanlardan uzaqsan, Səndən başqa ilah yoxdur! İmdad, imdad! Bizi Cəhənnəm odundan xilas et, ey Rəbbimiz!",
       "noteAz": ""
     }
+  ]
+}
